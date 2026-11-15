@@ -1,7 +1,7 @@
 {
-    "version":  "0.2.4",
-    "build":  17,
-    "minBuild":  17,
-    "apkUrl":  "https://raw.githubusercontent.com/prodownloader06-wq/palmera-releases/5cf4c1e7d668695e5a46a16d397d769498370fcb/palmera-pos.apk",
-    "notes":  "Akun petugas gudang dibuat dari menu Gudang (khusus Owner). Tombol terang/gelap ada di pojok kanan atas semua layar."
+    "version":  "0.2.5",
+    "build":  18,
+    "minBuild":  18,
+    "apkUrl":  "https://raw.githubusercontent.com/prodownloader06-wq/palmera-releases/8863cde86783b81e5328e72908f3f278f0f8f5aa/palmera-pos.apk",
+    "notes":  "Logo tampilan app kini bisa beda per outlet"
 }
