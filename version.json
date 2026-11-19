@@ -1,7 +1,7 @@
 {
-    "version":  "0.2.5",
-    "build":  18,
-    "minBuild":  18,
-    "apkUrl":  "https://raw.githubusercontent.com/prodownloader06-wq/palmera-releases/8863cde86783b81e5328e72908f3f278f0f8f5aa/palmera-pos.apk",
-    "notes":  "Logo tampilan app kini bisa beda per outlet"
+    "version":  "0.2.6",
+    "build":  19,
+    "minBuild":  19,
+    "apkUrl":  "https://raw.githubusercontent.com/prodownloader06-wq/palmera-releases/de2ab2c975fa3e38bfc69fb7311db729e14789f1/palmera-pos.apk",
+    "notes":  "Ekspor stiker label gudang ke gambar PNG; posisi nama di atas atau di samping QR"
 }
