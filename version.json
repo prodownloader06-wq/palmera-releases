@@ -1,7 +1,7 @@
 {
-    "version":  "0.2.6",
-    "build":  19,
-    "minBuild":  19,
-    "apkUrl":  "https://raw.githubusercontent.com/prodownloader06-wq/palmera-releases/de2ab2c975fa3e38bfc69fb7311db729e14789f1/palmera-pos.apk",
-    "notes":  "Ekspor stiker label gudang ke gambar PNG; posisi nama di atas atau di samping QR"
+    "version":  "0.2.7",
+    "build":  20,
+    "minBuild":  0,
+    "apkUrl":  "https://raw.githubusercontent.com/prodownloader06-wq/palmera-releases/b3128e4ff2ce9e3a296a66458604ec0742055abc/palmera-pos.apk",
+    "notes":  "Baru: absen karyawan dengan kartu QR, tombol SCAN di kasir, no HP pelanggan saat bayar, admin cabang bisa cetak label. Owner dan Admin perlu login ulang sekali."
 }
