@@ -1,7 +1,7 @@
 {
-    "version":  "0.2.7",
-    "build":  20,
+    "version":  "0.2.8",
+    "build":  21,
     "minBuild":  0,
-    "apkUrl":  "https://raw.githubusercontent.com/prodownloader06-wq/palmera-releases/b3128e4ff2ce9e3a296a66458604ec0742055abc/palmera-pos.apk",
-    "notes":  "Baru: absen karyawan dengan kartu QR, tombol SCAN di kasir, no HP pelanggan saat bayar, admin cabang bisa cetak label. Owner dan Admin perlu login ulang sekali."
+    "apkUrl":  "https://raw.githubusercontent.com/prodownloader06-wq/palmera-releases/22495fc86aeb6c80dd59462b0f06972c8048ad86/palmera-pos.apk",
+    "notes":  "Baru: hapus dan sunting stiker barcode serta stok gudang, stiker disimpan sebagai gambar, stok opname, absen bersuara, koreksi absen, unduh laporan PDF/Excel."
 }
