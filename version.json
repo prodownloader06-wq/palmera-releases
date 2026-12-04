@@ -1,7 +1,7 @@
 {
-    "version":  "0.2.8",
-    "build":  21,
+    "version":  "0.2.9",
+    "build":  22,
     "minBuild":  0,
-    "apkUrl":  "https://raw.githubusercontent.com/prodownloader06-wq/palmera-releases/22495fc86aeb6c80dd59462b0f06972c8048ad86/palmera-pos.apk",
-    "notes":  "Baru: hapus dan sunting stiker barcode serta stok gudang, stiker disimpan sebagai gambar, stok opname, absen bersuara, koreksi absen, unduh laporan PDF/Excel."
+    "apkUrl":  "https://raw.githubusercontent.com/prodownloader06-wq/palmera-releases/553ce94df959b90f1914856767d5383f1cb6131f/palmera-pos.apk",
+    "notes":  "Baru: admin cabang bisa mendaftarkan karyawan tokonya, melihat dan mengoreksi absensi, Stok Toko, dan minta barang ke gudang."
 }
