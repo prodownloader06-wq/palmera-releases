@@ -1,7 +1,7 @@
 {
-    "version":  "0.2.9",
-    "build":  22,
+    "version":  "0.2.10",
+    "build":  23,
     "minBuild":  0,
-    "apkUrl":  "https://raw.githubusercontent.com/prodownloader06-wq/palmera-releases/553ce94df959b90f1914856767d5383f1cb6131f/palmera-pos.apk",
-    "notes":  "Baru: admin cabang bisa mendaftarkan karyawan tokonya, melihat dan mengoreksi absensi, Stok Toko, dan minta barang ke gudang."
+    "apkUrl":  "https://raw.githubusercontent.com/prodownloader06-wq/palmera-releases/bc303efa7fe8810cd14bd7d61a9f1c6c5e492797/palmera-pos.apk",
+    "notes":  "Baru: zona waktu bisa diatur per cabang (Kelola Outlet, ikon jam). Jam absen dan transaksi mengikuti zona cabang."
 }
